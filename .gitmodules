@@ -1,0 +1,3 @@
+[submodule "2026-10/source"]
+	path = 2026-10/source
+	url = https://github.com/loganhutcheson/hackerrank-orchestrate-october26.git
